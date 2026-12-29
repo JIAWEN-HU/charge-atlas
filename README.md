@@ -2,7 +2,8 @@
 
 Research preview of public EV charger status in Portugal (MOBI.E) and Barcelona (Endolla), replayed hourly from an open archive.
 
-**Live page:** https://wild-lemon.github.io/charge-atlas/
+**Live page:** https://jiawen-hu.github.io/charge-atlas/
+Archive and collectors: https://github.com/JIAWEN-HU/Endolla-watch
 
 Data: MOBI.E via the Portuguese National Access Point; Open Data BCN (CC BY 4.0).
 Archive and collectors: https://github.com/Wild-Lemon/Endolla-watch
